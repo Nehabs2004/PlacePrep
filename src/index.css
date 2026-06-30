@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-darkBg text-textPrimary font-sans antialiased overflow-x-hidden;
+    background-color: #0B0F1A;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F1A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1E2640;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6C63FF;
+}
+
+/* Custom classes for gradients and card stylings */
+.btn-primary {
+  @apply bg-gradient-to-r from-primaryAccent to-secondaryAccent text-darkBg font-semibold px-4 py-2 rounded-xl transition-all duration-300 hover:opacity-90 active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-darkSurface border border-darkBorder hover:border-primaryAccent/50 text-textPrimary font-semibold px-4 py-2 rounded-xl transition-all duration-300 active:scale-95;
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, rgba(20, 25, 40, 0.9) 0%, rgba(30, 38, 64, 0.4) 100%);
+  border: 1px solid #1E2640;
+}
+
+/* Glow effects */
+.glow-primary {
+  box-shadow: 0 0 20px rgba(108, 99, 255, 0.15);
+}
+
+.glow-secondary {
+  box-shadow: 0 0 20px rgba(0, 212, 170, 0.15);
+}
